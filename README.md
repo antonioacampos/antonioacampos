@@ -44,4 +44,6 @@ Automóveis, academia, clube de tiro e leitura. Assunto para puxar conversa: qua
 
 ## Contato
 
-Pelo próprio GitHub: [@antonioacampos](https://github.com/antonioacampos). Abro issue ou respondo por aqui.
+Pelo [LinkedIn](https://www.linkedin.com/in/antonioacampos) ou pelo GitHub: [@antonioacampos](https://github.com/antonioacampos).
+
+Site pessoal: [antonioacampos.github.io](https://antonioacampos.github.io/)
